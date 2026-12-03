@@ -444,6 +444,7 @@ export default function Header({
                             >
                               <Link
                                 href={`/product/${item.slug}/`}
+                                prefetch={false}
                                 className="
                           group/item
                           flex items-center justify-between gap-3
