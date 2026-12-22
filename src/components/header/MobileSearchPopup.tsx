@@ -39,12 +39,12 @@ export default function MobileSearchPopup({
     /* ---------- OVERLAY ---------- */
     <div
       className="fixed inset-0 z-[999] bg-black/50 backdrop-blur-[2px]"
-      onClick={onClose} // 👈 click outside closes
+      onClick={onClose} // click outside closes
     >
       {/* ---------- CONTENT ---------- */}
       <div
         ref={contentRef}
-        onClick={(e) => e.stopPropagation()} // 👈 prevent close when clicking inside
+        onClick={(e) => e.stopPropagation()} // prevent close when clicking inside
         className="bg-white w-full max-w-full"
       >
         {/* Search bar */}
@@ -62,7 +62,7 @@ export default function MobileSearchPopup({
           </button>
         </div>
 
-        {/* Results */}
+
         {/* Results */}
         <div className="relative">
           <SearchDropdown

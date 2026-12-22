@@ -36,32 +36,34 @@ export default function UserDropdown() {
     >
       <button
         onClick={() => setOpen((prev) => !prev)}
-        className="flex pointer-cursor flex-col items-center justify-center rounded-full  transition"
+        className="flex cursor-pointer pointer-cursor flex-col items-center justify-center rounded-full  transition"
       >
         <User size={18} color="#262a18" />
         <span className="block text-[10px]">Account</span>
       </button>
 
       <div
-        className={`absolute right-0 mt-2 w-44  border-[#262A1833] border-[1px] bg-white shadow-lg transition-all duration-200 ${
+        className={`absolute right-0 top-full z-[60] w-44 pt-2 transition-all duration-200 ${
           open
             ? "visible translate-y-0 opacity-100"
             : "invisible -translate-y-2 opacity-0"
         }`}
       >
-        <Link
-          href="/login"
-          className="block px-4 py-3 text-sm hover:bg-gray-100"
-        >
-          Login
-        </Link>
+        <div className="border-[#262A1833] border-[1px] bg-white shadow-lg">
+          <Link
+            href="/login"
+            className="block px-4 py-3 text-sm hover:bg-gray-100"
+          >
+            Login
+          </Link>
 
-        <Link
-          href="/register"
-          className="block px-4 py-3 text-sm hover:bg-gray-100"
-        >
-          Register
-        </Link>
+          <Link
+            href="/register"
+            className="block px-4 py-3 text-sm hover:bg-gray-100"
+          >
+            Register
+          </Link>
+        </div>
       </div>
     </div>
   );

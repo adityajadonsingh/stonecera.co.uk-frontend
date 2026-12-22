@@ -6,7 +6,7 @@ import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
 import Header from "@/components/Header";
-import { getAllCategories, getAllCategoriesWithProducts } from "@/lib/api/category";
+import { getAllCategoriesWithProducts } from "@/lib/api/category";
 import { getFooterDetail } from "@/lib/api/footer";
 import Footer from "@/components/Footer";
 import { WishlistProvider } from "@/context/WishlistContext";
